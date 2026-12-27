@@ -36,9 +36,10 @@ Tech Stack
 
 Screenshots
 
+<img width="240" alt="image" src="https://github.com/user-attachments/assets/529340cc-6baa-4ce1-809f-5b747be2362d" />
 
 Login & Account Creation
-<img width="240" alt="image" src="https://github.com/user-attachments/assets/529340cc-6baa-4ce1-809f-5b747be2362d" />
+
 
 
 
