@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">BookTracker</string>
+    <string name="title_my_bookshelf">My Bookshelf</string>
+    <string name="subtitle_bookshelf">Track your reading journey</string>
+    <string name="cd_reading_mascot">Reading Mascot</string>
+    <string name="cd_add_book">Add new book</string>
+    <string name="cd_back">Back</string>
+
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_log_in">Log In</string>
+    <string name="btn_create_account">Create an Account</string>
+
+    <string name="welcome_bookshelf">Welcome to your bookshelf!</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_bookshelf">Bookshelf</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_add_book">Add Book</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Bookshelf Tabs -->
+    <string name="tab_current_reads">Current Reads</string>
+    <string name="tab_finished">Finished</string>
+    <string name="tab_tbr">TBR</string>
+
+    <!-- Dialog Add / Edit Book -->
+    <string name="dialog_add_book_title">Add New Book</string>
+    <string name="dialog_edit_book_title">Edit Book</string>
+    <string name="hint_book_title">Book Title *</string>
+    <string name="hint_author_name">Author Name</string>
+    <string name="label_select_bookshelf">Select Bookshelf</string>
+    <string name="hint_current_page">Current Page</string>
+    <string name="hint_total_pages">Total Pages</string>
+    <string name="label_your_rating">Your Rating</string>
+    <string name="hint_notes_review">Notes / Review (Optional)</string>
+    <string name="label_custom_spine_color">Custom Spine Color</string>
+    <string name="label_hue">Hue</string>
+    <string name="label_sat">Sat</string>
+    <string name="label_val">Val</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_add_to_shelf">Add to Shelf</string>
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="btn_delete_book">Delete Book</string>
+</resources>

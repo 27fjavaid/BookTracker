@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary - Terracotta / Rust -->
+    <color name="terracotta_primary">#C05621</color>
+    <color name="terracotta_on_primary">#FFFFFF</color>
+    <color name="terracotta_primary_container">#F8DACB</color>
+    <color name="terracotta_on_primary_container">#3D1506</color>
+
+    <!-- Accent - Warm Peach -->
+    <color name="peach_accent">#F7D0AB</color>
+
+    <!-- Secondary - Sage Green -->
+    <color name="sage_secondary">#557A60</color>
+    <color name="sage_on_secondary">#FFFFFF</color>
+    <color name="sage_secondary_container">#D8E6DA</color>
+    <color name="sage_on_secondary_container">#152E1E</color>
+
+    <!-- Background & Surface -->
+    <color name="parchment_background">#EEB2A9</color>
+    <color name="parchment_surface">#FAF6EE</color>
+    <color name="parchment_surface_variant">#EDE3D4</color>
+
+    <!-- Text & Outlines - Dark Espresso -->
+    <color name="espresso_text">#2B2118</color>
+    <color name="espresso_on_surface_variant">#4F4438</color>
+    <color name="espresso_outline">#827464</color>
+    <color name="espresso_outline_variant">#D3C4B3</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="terracotta_primary_dark">#FFB59B</color>
+    <color name="terracotta_on_primary_dark">#571E09</color>
+    <color name="terracotta_primary_container_dark">#78371F</color>
+    <color name="terracotta_on_primary_container_dark">#FFDBCD</color>
+
+    <color name="sage_secondary_dark">#A3D0AF</color>
+    <color name="sage_on_secondary_dark">#173722</color>
+    <color name="sage_secondary_container_dark">#2D4E38</color>
+    <color name="sage_on_secondary_container_dark">#BEECDB</color>
+
+    <color name="espresso_background_dark">#1E1B18</color>
+    <color name="espresso_surface_dark">#1E1B18</color>
+    <color name="espresso_surface_variant_dark">#4F4438</color>
+    <color name="parchment_text_dark">#EDE6DC</color>
+    <color name="parchment_on_surface_variant_dark">#D3C4B3</color>
+    <color name="espresso_outline_dark">#9C8E7E</color>
+
+    <!-- Base compatibility colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Cozy Spine Palette -->
+    <color name="spine_terracotta">#C05621</color>
+    <color name="spine_sage">#557A60</color>
+    <color name="spine_gold">#D99B26</color>
+    <color name="spine_dusty_rose">#B85B70</color>
+    <color name="spine_plum">#5A3B4E</color>
+
+    <!-- Wooden Bookcase Colors -->
+    <color name="wood_shelf_plank">#8B5A2B</color>
+    <color name="wood_shadow_lip">#5C3A21</color>
+    <color name="wood_highlight">#A6723D</color>
+    <color name="wood_side_wall">#7A4E24</color>
+
+    <!-- Book Cover Palette -->
+    <color name="cover_terracotta">#C05621</color>
+    <color name="cover_sage">#557A60</color>
+    <color name="cover_amber">#D99B26</color>
+    <color name="cover_forest">#3D5A45</color>
+    <color name="cover_deep_rust">#8C3A2B</color>
+    <color name="cover_plum">#7B526D</color>
+    <color name="cover_teal">#2E5A6B</color>
+    <color name="cover_navy">#2A4365</color>
+    <color name="cover_slate">#4A5568</color>
+</resources>

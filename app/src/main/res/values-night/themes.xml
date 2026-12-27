@@ -1,0 +1,36 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BookTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary (Terracotta / Rust) -->
+        <item name="colorPrimary">@color/terracotta_primary_dark</item>
+        <item name="colorOnPrimary">@color/terracotta_on_primary_dark</item>
+        <item name="colorPrimaryContainer">@color/terracotta_primary_container_dark</item>
+        <item name="colorOnPrimaryContainer">@color/terracotta_on_primary_container_dark</item>
+
+        <!-- Secondary (Sage Green) -->
+        <item name="colorSecondary">@color/sage_secondary_dark</item>
+        <item name="colorOnSecondary">@color/sage_on_secondary_dark</item>
+        <item name="colorSecondaryContainer">@color/sage_secondary_container_dark</item>
+        <item name="colorOnSecondaryContainer">@color/sage_on_secondary_container_dark</item>
+
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">@color/espresso_background_dark</item>
+        <item name="colorOnBackground">@color/parchment_text_dark</item>
+        <item name="colorSurface">@color/espresso_surface_dark</item>
+        <item name="colorOnSurface">@color/parchment_text_dark</item>
+        <item name="colorSurfaceVariant">@color/espresso_surface_variant_dark</item>
+        <item name="colorOnSurfaceVariant">@color/parchment_on_surface_variant_dark</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/parchment_text_dark</item>
+
+        <!-- Outlines -->
+        <item name="colorOutline">@color/espresso_outline_dark</item>
+        <item name="colorOutlineVariant">@color/espresso_surface_variant_dark</item>
+
+        <!-- System bar styling -->
+        <item name="android:statusBarColor">@color/espresso_background_dark</item>
+        <item name="android:navigationBarColor">@color/espresso_background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

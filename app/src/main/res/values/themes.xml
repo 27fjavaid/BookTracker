@@ -1,0 +1,38 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BookTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary (Terracotta / Rust) -->
+        <item name="colorPrimary">@color/terracotta_primary</item>
+        <item name="colorOnPrimary">@color/terracotta_on_primary</item>
+        <item name="colorPrimaryContainer">@color/terracotta_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/terracotta_on_primary_container</item>
+
+        <!-- Secondary (Sage Green) -->
+        <item name="colorSecondary">@color/sage_secondary</item>
+        <item name="colorOnSecondary">@color/sage_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/sage_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/sage_on_secondary_container</item>
+
+        <!-- Background & Surface (Warm Cream / Parchment) -->
+        <item name="android:colorBackground">@color/parchment_background</item>
+        <item name="colorOnBackground">@color/espresso_text</item>
+        <item name="colorSurface">@color/parchment_surface</item>
+        <item name="colorOnSurface">@color/espresso_text</item>
+        <item name="colorSurfaceVariant">@color/parchment_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/espresso_on_surface_variant</item>
+
+        <!-- Text Colors (Dark Espresso) -->
+        <item name="android:textColorPrimary">@color/espresso_text</item>
+
+        <!-- Outlines -->
+        <item name="colorOutline">@color/espresso_outline</item>
+        <item name="colorOutlineVariant">@color/espresso_outline_variant</item>
+
+        <!-- System bar styling -->
+        <item name="android:statusBarColor">@color/parchment_background</item>
+        <item name="android:navigationBarColor">@color/parchment_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.BookTracker" parent="Base.Theme.BookTracker" />
+</resources>
